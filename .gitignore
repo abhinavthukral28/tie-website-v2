@@ -1,0 +1,17 @@
+# Dev tools
+node_modules/
+serve.mjs
+screenshot.mjs
+package-lock.json
+package.json
+
+# Dev artifacts
+temporary screenshots/
+
+# Project docs (not needed on live site)
+CLAUDE.md
+brand_assets/brand_guide.md
+
+# Raw/unused assets
+brand_assets/logo.png
+brand_assets/sponsors/*-raw.png
