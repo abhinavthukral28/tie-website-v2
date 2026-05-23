@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partners — TiE Ottawa</title>
+  <meta name="description" content="Partner with TiE Ottawa — reach Ottawa's founder community, support high-quality events, and align with a trusted nonprofit.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="brand_assets/TiE-Ottawa-Logo-160x55.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { 'tie-red':'#E30613','tie-red-dark':'#B8050F','tie-red-deep':'#9E040D','tie-navy':'#0A1F44','tie-navy-deep':'#060E22','tie-navy-mid':'#0D2A5A','tie-blue':'#1F5AA6','tie-dark':'#333333','tie-gray':'#777777','tie-light':'#F4F4F4'},
+      fontFamily: { 'display':['Libre Baskerville','Georgia','serif'],'heading':['Montserrat','Helvetica Neue','Arial','sans-serif'],'body':['Open Sans','Helvetica Neue','Arial','sans-serif']}
+    }}}
+  </script>
+</head>
+<body class="bg-tie-navy-deep text-white overflow-x-hidden">
+
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-shadow duration-300" style="background: rgba(6,14,34,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.04);">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-16 lg:h-[72px]">
+      <a href="index.html" class="flex-shrink-0" aria-label="TiE Ottawa Home"><img src="brand_assets/TiE-Ottawa-Logo-160x55.png" alt="TiE Ottawa" class="h-8 lg:h-9 w-auto"></a>
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Main navigation">
+        <a href="about.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">About</a>
+        <a href="membership.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Membership</a>
+        <a href="events.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Events</a>
+        <a href="programs.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Programs</a>
+        <a href="community.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Community</a>
+        <a href="sponsors.html" class="nav-link active text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Partners</a>
+        <a href="contact.html" class="nav-link text-[13px] font-heading font-semibold text-white/70 uppercase tracking-wide">Contact</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-4"><a href="membership.html#join" class="btn-primary px-5 py-2 rounded text-[13px] font-heading font-bold uppercase tracking-wide">Join TiE</a></div>
+      <button id="mobileMenuBtn" class="lg:hidden p-2 text-white" aria-label="Toggle menu" aria-expanded="false"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu fixed top-16 right-0 bottom-0 w-72 bg-tie-navy-deep/98 backdrop-blur-lg border-l border-white/5 p-6 lg:hidden z-50 overflow-y-auto" aria-hidden="true">
+      <nav class="flex flex-col gap-3">
+        <a href="about.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">About</a>
+        <a href="membership.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Membership</a>
+        <a href="events.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Events</a>
+        <a href="programs.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Programs</a>
+        <a href="community.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Community</a>
+        <a href="sponsors.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Partners</a>
+        <a href="contact.html" class="text-base font-heading font-medium text-white/70 hover:text-tie-red transition-colors py-2">Contact</a>
+        <hr class="border-white/10 my-3">
+        <a href="membership.html#join" class="btn-primary px-5 py-2.5 rounded text-sm font-heading font-bold text-center uppercase tracking-wide">Join TiE</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero noise relative pt-32 pb-20 lg:pt-44 lg:pb-28">
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="reveal max-w-3xl">
+        <p class="breadcrumb-bar mb-6"><span class="dot"></span> Partners &amp; Sponsors</p>
+        <h1 class="font-display font-bold text-4xl lg:text-5xl xl:text-6xl leading-[1.06] text-white mb-6">
+          Partner with Ottawa's<br><span class="text-tie-red">entrepreneurship</span> community.
+        </h1>
+        <p class="font-body text-lg text-white/55 max-w-2xl leading-relaxed mb-8">
+          Support founders while building trusted relationships with TiE Ottawa's network of entrepreneurs, mentors, professionals, and ecosystem leaders.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#partner" class="btn-primary px-8 py-3.5 rounded text-sm font-heading font-bold uppercase tracking-wider">Partner With Us</a>
+          <a href="#current" class="btn-outline px-8 py-3.5 rounded text-sm font-heading font-semibold">Meet Our Partners</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CURRENT PARTNERS -->
+  <section id="current" class="bg-deep noise relative py-24 lg:py-28">
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="font-heading text-xs font-bold uppercase tracking-[0.25em] text-tie-red mb-5">Current Partners</p>
+        <h2 class="font-display font-bold text-3xl lg:text-4xl text-white mb-4">Backed by leaders.</h2>
+        <p class="font-body text-base text-white/45 max-w-xl mx-auto">Organizations who share our commitment to fostering entrepreneurship in Ottawa.</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-5 reveal" style="transition-delay:0.1s;">
+        <a href="https://welchllp.com/" target="_blank" rel="noopener" class="sponsor-tile" aria-label="Welch LLP"><img src="https://tieottawa.org/wp-content/uploads/2025/07/WelchLLP_logo.webp" alt="Welch LLP"></a>
+        <a href="https://seoplus.com/" target="_blank" rel="noopener" class="sponsor-tile" aria-label="SEOplus+"><img src="brand_assets/sponsors/seoplus.png" alt="SEOplus+"></a>
+        <a href="https://www.oakwood.ca/" target="_blank" rel="noopener" class="sponsor-tile" aria-label="OakWood"><img src="https://tieottawa.org/wp-content/uploads/2025/09/OakWoodLogo-01-scaled.png" alt="OakWood"></a>
+        <a href="https://www.hertfordadvisors.com/" target="_blank" rel="noopener" class="sponsor-tile" aria-label="Hertford Advisors"><img src="https://tieottawa.org/wp-content/uploads/2025/10/hertford_logo.png" alt="Hertford Advisors"></a>
+        <a href="https://carleton.ca/tim/" target="_blank" rel="noopener" class="sponsor-tile" aria-label="Carleton TIM"><img src="brand_assets/sponsors/tim.png" alt="Carleton TIM"></a>
+        <a href="https://www.uottawa.ca/study/career-experiential-learning/coop" target="_blank" rel="noopener" class="sponsor-tile" aria-label="uOttawa Co-Op"><img src="brand_assets/sponsors/uottawa.png" alt="uOttawa Co-Op"></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- WHY PARTNER -->
+  <section class="bg-advantage noise relative py-24 lg:py-32">
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="font-heading text-xs font-bold uppercase tracking-[0.25em] text-tie-red mb-5">Why Partner</p>
+        <h2 class="font-display font-bold text-3xl lg:text-4xl xl:text-[2.75rem] leading-[1.15] text-white mb-4">Reach Ottawa's most ambitious builders.</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="advantage-card rounded-xl p-7 lg:p-8 reveal">
+          <div class="program-badge mb-5">→</div>
+          <h3 class="font-heading font-bold text-base text-white mb-2">Reach Founders Directly</h3>
+          <p class="font-body text-sm text-white/45 leading-relaxed">Connect with Ottawa entrepreneurs at the events where they actually show up and pay attention.</p>
+        </div>
+        <div class="advantage-card rounded-xl p-7 lg:p-8 reveal" style="transition-delay:0.1s;">
+          <div class="program-badge mb-5">★</div>
+          <h3 class="font-heading font-bold text-base text-white mb-2">Support High-Quality Events</h3>
+          <p class="font-body text-sm text-white/45 leading-relaxed">Underwrite the programming that makes Ottawa's startup ecosystem stronger every year.</p>
+        </div>
+        <div class="advantage-card rounded-xl p-7 lg:p-8 reveal" style="transition-delay:0.2s;">
+          <div class="program-badge mb-5">+</div>
+          <h3 class="font-heading font-bold text-base text-white mb-2">Build Credibility</h3>
+          <p class="font-body text-sm text-white/45 leading-relaxed">Align your brand with a trusted, founder-led nonprofit that's been doing this for 20+ years.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- PARTNERSHIP TIERS -->
+  <section class="bg-events noise relative py-24 lg:py-32">
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="font-heading text-xs font-bold uppercase tracking-[0.25em] text-tie-red mb-5">Partnership Tiers</p>
+        <h2 class="font-display font-bold text-3xl lg:text-4xl xl:text-[2.75rem] leading-[1.15] text-white mb-4">Pick a level that fits.</h2>
+        <p class="font-body text-base text-white/45 max-w-2xl mx-auto">Tiers are a starting point — every partnership is shaped to your organization's goals and the role you want to play in the ecosystem.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-20">
+        <article class="tier-card rounded-2xl p-7 reveal">
+          <p class="font-heading text-[10px] font-bold uppercase tracking-[0.22em] text-white/40 mb-3">Tier 01</p>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">Community Partner</h3>
+          <p class="font-body text-sm text-white/55 leading-relaxed mb-6">For organizations that want to be part of the TiE Ottawa community at an entry level.</p>
+          <ul class="check-list mb-6">
+            <li>Logo placement on partner page</li>
+            <li>Event acknowledgements</li>
+            <li>Newsletter mentions</li>
+          </ul>
+        </article>
+
+        <article class="tier-card featured rounded-2xl p-7 reveal" style="transition-delay:0.08s;">
+          <p class="font-heading text-[10px] font-bold uppercase tracking-[0.22em] text-white/50 mb-3">Tier 02</p>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">Event Partner</h3>
+          <p class="font-body text-sm text-white/65 leading-relaxed mb-6">For organizations underwriting specific events, workshops, or program cohorts.</p>
+          <ul class="check-list mb-6">
+            <li>Co-branded event programming</li>
+            <li>Speaking opportunities</li>
+            <li>Founder introductions</li>
+            <li>All Community Partner benefits</li>
+          </ul>
+        </article>
+
+        <article class="tier-card rounded-2xl p-7 reveal" style="transition-delay:0.16s;">
+          <p class="font-heading text-[10px] font-bold uppercase tracking-[0.22em] text-white/40 mb-3">Tier 03</p>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">Strategic Partner</h3>
+          <p class="font-body text-sm text-white/55 leading-relaxed mb-6">For organizations committed to multi-year partnership with TiE Ottawa.</p>
+          <ul class="check-list mb-6">
+            <li>Strategic advisor seat</li>
+            <li>Co-developed programs</li>
+            <li>Year-round visibility</li>
+            <li>All Event Partner benefits</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- PARTNER INQUIRY -->
+  <section id="partner" class="bg-cta-mid noise relative py-24 lg:py-32">
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="reveal">
+          <p class="font-heading text-xs font-bold uppercase tracking-[0.25em] text-tie-red mb-5">Partner Inquiry</p>
+          <h2 class="font-display font-bold text-3xl lg:text-4xl xl:text-[2.75rem] leading-[1.15] text-white mb-6">Let's design something that works for both of us.</h2>
+          <p class="font-body text-base text-white/55 leading-relaxed mb-6">Send a short note and we'll set up a conversation — no boilerplate decks, no pressure.</p>
+          <ul class="check-list mb-8">
+            <li>Direct response from the TiE Ottawa team</li>
+            <li>No standardized packages — partnerships are tailored</li>
+            <li>References from existing partners on request</li>
+          </ul>
+          <div class="flex flex-wrap gap-4">
+            <a href="contact.html?inquiry=sponsor" class="btn-primary px-7 py-3.5 rounded text-sm font-heading font-bold uppercase tracking-wider">Start a Partnership Conversation</a>
+            <a href="mailto:info@tieottawa.org" class="btn-outline px-7 py-3.5 rounded text-sm font-heading font-semibold">Email Us Directly</a>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay:0.12s;">
+          <div class="contact-box rounded-2xl p-8">
+            <p class="font-heading text-xs font-bold uppercase tracking-widest text-tie-red mb-4">What you'll be asked</p>
+            <ul class="space-y-4">
+              <li class="flex gap-4">
+                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-tie-red/15 border border-tie-red/40 flex items-center justify-center text-tie-red font-heading font-bold text-xs">01</span>
+                <div><p class="font-heading font-semibold text-sm text-white">Your organization</p><p class="font-body text-xs text-white/45 mt-1">What you do, who you serve.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-tie-red/15 border border-tie-red/40 flex items-center justify-center text-tie-red font-heading font-bold text-xs">02</span>
+                <div><p class="font-heading font-semibold text-sm text-white">What you want to achieve</p><p class="font-body text-xs text-white/45 mt-1">Visibility, recruiting, deal flow, ecosystem reach.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-tie-red/15 border border-tie-red/40 flex items-center justify-center text-tie-red font-heading font-bold text-xs">03</span>
+                <div><p class="font-heading font-semibold text-sm text-white">Timeline &amp; commitment</p><p class="font-body text-xs text-white/45 mt-1">One event, one season, or a multi-year partnership.</p></div>
+              </li>
+            </ul>
+            <div class="notice-box rounded-xl px-4 py-3 mt-6">
+              <p class="font-body text-xs"><strong class="font-heading font-bold uppercase tracking-wider text-tie-red">Integration Note —</strong> Wire the Partner CTA to the approved Zoho contact/sponsor inquiry form before launch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-tie-navy-deep border-t border-white/5 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-14">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <img src="brand_assets/TiE-Ottawa-Logo-White.png" alt="TiE Ottawa" class="h-14 w-auto mb-4">
+          <p class="font-body text-sm text-white/35 leading-relaxed max-w-xs">Fostering entrepreneurship in Ottawa through mentoring, networking, education, and funding since 2002.</p>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-xs text-white/60 uppercase tracking-widest mb-5">Explore</h4>
+          <ul class="space-y-2.5">
+            <li><a href="about.html" class="footer-link font-body text-sm text-white/35">About</a></li>
+            <li><a href="membership.html" class="footer-link font-body text-sm text-white/35">Membership</a></li>
+            <li><a href="events.html" class="footer-link font-body text-sm text-white/35">Events</a></li>
+            <li><a href="programs.html" class="footer-link font-body text-sm text-white/35">Programs</a></li>
+            <li><a href="community.html" class="footer-link font-body text-sm text-white/35">Community</a></li>
+            <li><a href="sponsors.html" class="footer-link font-body text-sm text-white/35">Partners</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-xs text-white/60 uppercase tracking-widest mb-5">Get Involved</h4>
+          <ul class="space-y-2.5">
+            <li><a href="membership.html#join" class="footer-link font-body text-sm text-white/35">Become a Member</a></li>
+            <li><a href="events.html#upcoming" class="footer-link font-body text-sm text-white/35">Upcoming Events</a></li>
+            <li><a href="sponsors.html#partner" class="footer-link font-body text-sm text-white/35">Partner With Us</a></li>
+            <li><a href="contact.html" class="footer-link font-body text-sm text-white/35">Contact</a></li>
+            <li><a href="https://tie.org" target="_blank" rel="noopener" class="footer-link font-body text-sm text-white/35">TiE Global</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-xs text-white/60 uppercase tracking-widest mb-5">Connect</h4>
+          <p class="font-body text-sm text-white/35 mb-2">Ottawa, Ontario, Canada</p>
+          <a href="mailto:info@tieottawa.org" class="footer-link font-body text-sm text-white/35 block mb-4">info@tieottawa.org</a>
+          <div class="flex gap-3 mt-4">
+            <a href="https://ca.linkedin.com/company/tiecon-ottawa" target="_blank" rel="noopener" class="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-white/35 hover:text-tie-red hover:border-tie-red/40 transition-colors duration-200" aria-label="LinkedIn">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-xs text-white/25">&copy; 2026 TiE Ottawa. All rights reserved. &middot; <a href="privacy.html" class="footer-link text-white/35 hover:text-tie-red">Privacy</a></p>
+        <p class="font-body text-xs text-white/25">Part of <a href="https://tie.org" target="_blank" rel="noopener" class="footer-link text-white/35 hover:text-tie-red">TiE Global</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

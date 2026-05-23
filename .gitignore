@@ -7,6 +7,8 @@ package.json
 
 # Dev artifacts
 temporary screenshots/
+.playwright-mcp/
+*.zip
 
 # Project docs (not needed on live site)
 CLAUDE.md
